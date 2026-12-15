@@ -178,21 +178,23 @@ depend on where you click.
 
 ## GitHub submission
 
-Create an empty repository on GitHub (do not initialize it with a README if you
-already have this local README). Replace `YOUR-USERNAME` and `YOUR-REPOSITORY`
-with your GitHub account and repository name. Run these commands from this
-project directory:
+This project is available at
+[github.com/yasaswini525/Color-Detection-Project](https://github.com/yasaswini525/Color-Detection-Project).
+The repository root contains this project inside the `Color-Detection-Project`
+folder. To clone it:
 
 ```powershell
-git init
-git add .
-git commit -m "Build interactive color detection project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+git clone https://github.com/yasaswini525/Color-Detection-Project.git
+cd Color-Detection-Project
 ```
 
-If the repository already has a remote, inspect it with `git remote -v` and use
-`git remote set-url origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git`
-instead of adding a second `origin`. Sign in when Git prompts you; never put a
-GitHub token in the source files.
+For this checkout, run Git commands from the outer repository folder:
+
+```powershell
+git remote -v
+git add Color-Detection-Project
+git commit -m "Update color detection project"
+git push origin main
+```
+
+Sign in when Git prompts you; never put a GitHub token in the source files.
